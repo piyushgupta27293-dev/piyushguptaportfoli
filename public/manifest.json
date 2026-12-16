@@ -1,0 +1,16 @@
+{
+  "name": "Piyush Gupta | Developer Portfolio",
+  "short_name": "Piyush Gupta",
+  "description": "Java and Full Stack Developer Portfolio of Piyush Gupta",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

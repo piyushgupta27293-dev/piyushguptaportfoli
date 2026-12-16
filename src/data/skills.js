@@ -1,0 +1,75 @@
+export const skillCategories = [
+  {
+    id: 'programming',
+    title: 'Programming Languages',
+    icon: 'Code2',
+    accent: 'from-indigo-500 to-violet-500',
+    skills: [
+      { name: 'Java', level: 88 },
+      { name: 'Python', level: 82 },
+      { name: 'C', level: 78 },
+      { name: 'C++', level: 76 },
+    ],
+  },
+  {
+    id: 'web',
+    title: 'Web Technologies',
+    icon: 'Globe',
+    accent: 'from-cyan-500 to-blue-500',
+    skills: [
+      { name: 'HTML5', level: 90 },
+      { name: 'CSS3', level: 85 },
+      { name: 'JavaScript', level: 80 },
+      { name: 'React & Tailwind', level: 72 },
+    ],
+  },
+  {
+    id: 'database',
+    title: 'Database & Backend',
+    icon: 'Database',
+    accent: 'from-emerald-500 to-teal-500',
+    skills: [
+      { name: 'MySQL', level: 85 },
+      { name: 'SQL', level: 85 },
+      { name: 'JDBC', level: 82 },
+      { name: 'CRUD Architecture', level: 86 },
+    ],
+  },
+  {
+    id: 'core',
+    title: 'Core Computer Science',
+    icon: 'Cpu',
+    accent: 'from-amber-500 to-orange-500',
+    skills: [
+      { name: 'Data Structures & Algorithms', level: 80 },
+      { name: 'DBMS', level: 84 },
+      { name: 'Object-Oriented Programming', level: 88 },
+      { name: 'Computer Networks', level: 78 },
+      { name: 'Computer Architecture', level: 75 },
+    ],
+  },
+  {
+    id: 'tools',
+    title: 'Tools & Platforms',
+    icon: 'Terminal',
+    accent: 'from-rose-500 to-pink-500',
+    skills: [
+      { name: 'Git', level: 82 },
+      { name: 'GitHub', level: 85 },
+      { name: 'Linux', level: 78 },
+      { name: 'VS Code / IntelliJ', level: 88 },
+    ],
+  },
+  {
+    id: 'development',
+    title: 'Development Focus',
+    icon: 'Layers',
+    accent: 'from-purple-500 to-indigo-500',
+    skills: [
+      { name: 'Java Application Development', level: 86 },
+      { name: 'Database Connectivity', level: 84 },
+      { name: 'Full-Stack Web Apps', level: 78 },
+      { name: 'Network Monitoring Concepts', level: 74 },
+    ],
+  },
+];
