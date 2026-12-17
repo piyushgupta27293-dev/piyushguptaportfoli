@@ -65,7 +65,7 @@ export function Hero() {
 
             <Button
               href={personalData.resumeUrl}
-              download="Piyush_Gupta_Resume.pdf"
+              download="Piyush_Gupta_Professional_Resume_Final.pdf"
               size="lg"
               variant="outline"
             >

@@ -1,10 +1,11 @@
-import { Github, Linkedin, Code2, Mail } from 'lucide-react';
+import { Github, Linkedin, Code2, Mail, Terminal } from 'lucide-react';
 import { socialLinks } from '../../data/socialLinks';
 
 const iconMap = {
   github: Github,
   linkedin: Linkedin,
   code: Code2,
+  gfg: Terminal,
   mail: Mail,
 };
 
