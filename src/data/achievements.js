@@ -1,5 +1,13 @@
 export const achievements = [
   {
+    id: 'nayepankh-selection',
+    title: 'Software Development Intern Selection',
+    subtitle: 'NayePankh Foundation (via Internshala) • Nov 2026',
+    description:
+      'Awarded Certificate of Selection for securing a Software Development internship at NayePankh Foundation through Internshala (Cert: c3874uign5x).',
+    tag: 'Internship',
+  },
+  {
     id: 'shadowfox-selection',
     title: 'Full-Stack Developer Intern Selection',
     subtitle: 'ShadowFox • December 2026',
@@ -24,11 +32,19 @@ export const achievements = [
     tag: 'Academic',
   },
   {
-    id: 'cisco-suite',
-    title: '6 Cisco Networking Academy Credentials',
-    subtitle: 'Python, Data Science & Modern AI',
+    id: 'infosys-springboard-suite',
+    title: '6 Infosys Springboard Credentials',
+    subtitle: 'Cyber Security, AI, Data Science & Web Dev • Dec 2026',
     description:
-      'Completed multiple industry-aligned tracks covering Python Essentials 1 & 2, Data Analytics, Data Science, and Modern AI.',
+      'Completed 6 verified Infosys Springboard certifications covering Introduction to Cyber Security, Artificial Intelligence, Data Science, HTML5, CSS3, and JavaScript.',
+    tag: 'Certifications',
+  },
+  {
+    id: 'cisco-suite',
+    title: '7 Cisco Networking Academy Credentials',
+    subtitle: 'Cybersecurity, Python, Data Science & Modern AI',
+    description:
+      'Completed multiple industry-aligned tracks covering Introduction to Cybersecurity, Python Essentials 1 & 2, Data Analytics, Data Science, and Modern AI.',
     tag: 'Certifications',
   },
 ];
@@ -39,6 +55,6 @@ export const coreStrengths = [
   { name: 'Communication', detail: 'Clear technical documentation & collaborative handoffs' },
   { name: 'Team Collaboration', detail: 'Working effectively with mentors and peers' },
   { name: 'Adaptability', detail: 'Picking up new frameworks and stacks quickly' },
-  { name: 'Quick Learning', detail: 'Consistent upskilling via NPTEL & Cisco tracks' },
+  { name: 'Quick Learning', detail: 'Consistent upskilling via NPTEL, Infosys Springboard & Cisco tracks' },
   { name: 'Time Management', detail: 'Balancing B.Tech coursework, internships & projects' },
 ];

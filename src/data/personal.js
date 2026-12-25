@@ -27,12 +27,12 @@ export const personalData = {
   graduationYear: 'Expected 2028',
   availability: 'Open to Internships & Collaborations',
   profileImage: profileImg,
-  resumeUrl: '/resume/Piyush_Gupta_Professional_Resume_Final.pdf',
+  resumeUrl: './resume/Piyush_Gupta_Professional_Resume_Final.pdf',
   stats: [
     { label: 'CGPA (RGPV)', value: '7.29' },
     { label: 'Projects Built', value: '5+' },
-    { label: 'Certifications', value: '9+' },
-    { label: 'Internships', value: '2' },
+    { label: 'Certifications', value: '18+' },
+    { label: 'Internships', value: '3' },
   ],
   areasOfInterest: [
     'Software Development',

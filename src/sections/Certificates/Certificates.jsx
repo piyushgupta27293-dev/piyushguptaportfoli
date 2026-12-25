@@ -18,7 +18,7 @@ export function Certificates() {
         eyebrow="Verified Learning"
         title="Certifications &"
         highlight="Credentials"
-        subtitle="Completed courses from NPTEL (IIT Kharagpur), Cisco Networking Academy, and technical workshops."
+        subtitle="Completed courses from NPTEL (IIT Kharagpur), Infosys Springboard, Cisco Networking Academy, and technical workshops."
       />
 
       <div className="mb-10 flex flex-wrap justify-center gap-2">
