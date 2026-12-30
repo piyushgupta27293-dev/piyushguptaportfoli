@@ -18,9 +18,9 @@ export function Button({
 
   const variants = {
     primary:
-      'bg-gradient-to-r from-indigo-600 to-cyan-500 text-white shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 hover:brightness-110',
+      'bg-gradient-to-r from-blue-600 via-sky-500 to-cyan-400 text-white shadow-[0_0_24px_rgba(56,189,248,0.38)] hover:shadow-[0_0_32px_rgba(56,189,248,0.6)] hover:brightness-110',
     outline:
-      'border border-slate-300 dark:border-slate-700/80 bg-white/70 dark:bg-slate-900/60 text-slate-800 dark:text-slate-200 hover:border-indigo-500/60 hover:text-indigo-600 dark:hover:text-cyan-300 backdrop-blur-md',
+      'border border-slate-300 dark:border-blue-400/30 bg-white/75 dark:bg-[#06112a]/65 text-slate-800 dark:text-slate-100 hover:border-cyan-400/80 hover:text-indigo-600 dark:hover:text-cyan-300 backdrop-blur-md',
     ghost:
       'text-slate-700 dark:text-slate-300 hover:bg-slate-200/60 dark:hover:bg-slate-800/70',
   };

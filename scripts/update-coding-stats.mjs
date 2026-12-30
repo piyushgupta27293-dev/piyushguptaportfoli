@@ -17,11 +17,26 @@ async function fetchJson(url) {
 
 async function main() {
   const current = JSON.parse(readFileSync(STATS_PATH, 'utf8'));
+  const ghUser = current.github?.username || 'piyushgupta27293-dev';
   const lcUser = current.leetcode.username;
   const gfgUser = current.geeksforgeeks.username;
 
+  let nextGitHub = current.github || { username: ghUser, publicRepos: 5, followers: 0 };
   let nextLeetCode = current.leetcode;
   let nextGfg = current.geeksforgeeks;
+
+  try {
+    const gh = await fetchJson(`https://api.github.com/users/${ghUser}`);
+    if (typeof gh?.public_repos === 'number') {
+      nextGitHub = {
+        username: ghUser,
+        publicRepos: gh.public_repos ?? nextGitHub.publicRepos,
+        followers: gh.followers ?? nextGitHub.followers,
+      };
+    }
+  } catch (err) {
+    console.warn('GitHub fetch skipped:', err.message);
+  }
 
   try {
     const lc = await fetchJson(`https://leetcode-stats-api.herokuapp.com/${lcUser}`);
@@ -61,6 +76,7 @@ async function main() {
 
   const updated = {
     lastUpdated: new Date().toISOString(),
+    github: nextGitHub,
     leetcode: nextLeetCode,
     geeksforgeeks: nextGfg,
   };

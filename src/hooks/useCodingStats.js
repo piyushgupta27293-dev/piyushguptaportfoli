@@ -16,6 +16,22 @@ async function fetchWithTimeout(url, timeoutMs = 6000) {
   }
 }
 
+async function fetchGitHubStats(username) {
+  try {
+    const data = await fetchWithTimeout(`https://api.github.com/users/${username}`);
+    if (data && typeof data.public_repos === 'number') {
+      return {
+        username,
+        publicRepos: data.public_repos ?? 0,
+        followers: data.followers ?? 0,
+      };
+    }
+  } catch {
+    // Fall back to cached/static data
+  }
+  return null;
+}
+
 async function fetchLeetCodeStats(username) {
   try {
     const data = await fetchWithTimeout(
@@ -117,7 +133,8 @@ export function useCodingStats() {
   const refresh = useCallback(async () => {
     setIsRefreshing(true);
     try {
-      const [lc, gfg] = await Promise.all([
+      const [gh, lc, gfg] = await Promise.all([
+        fetchGitHubStats(fallbackStats.github.username),
         fetchLeetCodeStats(fallbackStats.leetcode.username),
         fetchGfgStats(fallbackStats.geeksforgeeks.username),
       ]);
@@ -125,6 +142,7 @@ export function useCodingStats() {
       setStats((prev) => {
         const next = {
           lastUpdated: new Date().toISOString(),
+          github: gh || prev.github,
           leetcode: lc || prev.leetcode,
           geeksforgeeks: gfg || prev.geeksforgeeks,
         };

@@ -54,6 +54,7 @@ export function CodingProfiles() {
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
         {codingProfiles.map((profile) => {
           const Icon = profileIcons[profile.platform] || Code2;
+          const isGitHub = profile.id === 'github';
           const isLeetCode = profile.id === 'leetcode';
           const isGfg = profile.id === 'geeksforgeeks';
 
@@ -84,6 +85,23 @@ export function CodingProfiles() {
                 <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
                   {profile.description}
                 </p>
+
+                {isGitHub && stats?.github && (
+                  <div className="mt-4 grid grid-cols-2 gap-2 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-950/50 p-3 text-xs">
+                    <div>
+                      <p className="text-slate-500 dark:text-slate-400">Repositories</p>
+                      <p className="font-display text-base font-bold text-slate-900 dark:text-white">
+                        {stats.github.publicRepos}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-slate-500 dark:text-slate-400">Followers</p>
+                      <p className="font-mono font-semibold text-sky-600 dark:text-cyan-300">
+                        {stats.github.followers}
+                      </p>
+                    </div>
+                  </div>
+                )}
 
                 {isLeetCode && stats?.leetcode && (
                   <div className="mt-4 grid grid-cols-2 gap-2 rounded-xl border border-slate-200/80 dark:border-slate-800 bg-slate-50/80 dark:bg-slate-950/50 p-3 text-xs">

@@ -1,5 +1,6 @@
 import { ThemeProvider } from './context/ThemeContext';
 import { Layout } from './components/layout/Layout';
+import { Reveal } from './components/common/Reveal';
 import { Hero } from './sections/Hero/Hero';
 import { About } from './sections/About/About';
 import { Skills } from './sections/Skills/Skills';
@@ -16,15 +17,33 @@ export default function App() {
     <ThemeProvider>
       <Layout>
         <Hero />
-        <About />
-        <Skills />
-        <Experience />
-        <Projects />
-        <Education />
-        <Achievements />
-        <Certificates />
-        <CodingProfiles />
-        <Contact />
+        <Reveal>
+          <About />
+        </Reveal>
+        <Reveal>
+          <Skills />
+        </Reveal>
+        <Reveal>
+          <Experience />
+        </Reveal>
+        <Reveal>
+          <Projects />
+        </Reveal>
+        <Reveal>
+          <Education />
+        </Reveal>
+        <Reveal>
+          <Achievements />
+        </Reveal>
+        <Reveal>
+          <Certificates />
+        </Reveal>
+        <Reveal>
+          <CodingProfiles />
+        </Reveal>
+        <Reveal>
+          <Contact />
+        </Reveal>
       </Layout>
     </ThemeProvider>
   );
