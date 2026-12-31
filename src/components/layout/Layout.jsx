@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Navbar } from './Navbar';
 import { Footer } from './Footer';
 import { ScrollToTop } from '../common/ScrollToTop';
+import { BackgroundMusic } from '../common/BackgroundMusic';
 import cosmicBg from '../../assets/images/backgrounds/cosmic-horizon.jpg';
 
 export function Layout({ children }) {
@@ -57,6 +58,7 @@ export function Layout({ children }) {
       <Navbar />
       <main>{children}</main>
       <Footer />
+      <BackgroundMusic />
       <ScrollToTop />
     </div>
   );
